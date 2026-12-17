@@ -1,0 +1,1 @@
+import{f as S}from"./part-QPRNXGHT.js";S();var u=s=>{let t,o=new Set,c=(e,r)=>{let n=typeof e=="function"?e(t):e;if(!Object.is(n,t)){let l=t;t=r??(typeof n!="object"||n===null)?n:Object.assign({},t,n),o.forEach(f=>f(t,l))}},i=()=>t,a={setState:c,getState:i,getInitialState:()=>b,subscribe:e=>(o.add(e),()=>o.delete(e))},b=t=s(c,i,a);return a},p=(s=>s?u(s):u);export{p as a};
